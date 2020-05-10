@@ -13,7 +13,6 @@ La population des données d’exemple ne sont pas répertoriées dans les liste
 Voici les requêtes sur les pages de détails : 
 
 <table>
-
 <tr>
  <th scope="col">Relation</th>
  <th scope="col">Requêtes</th>
@@ -96,5 +95,67 @@ Obtention des détails
 <li>CentrePratique : nom</li>
 </ul>
   </td>
+</tr>
+</table>
+
+Voici les requêtes sur les pages de listes. **Les attributs en majuscules sont filtrables** et les requêtes sont paginés avec un `offset` et un `limit` : 
+
+<table>
+<tr>
+ <th scope="col">Relation</th>
+ <th scope="col">Requêtes</th>
+</tr>
+<tr>
+ <td>Sport</td>
+ <td>
+Obtention d’une collection
+<ul>
+<li>Sport : id, NOM</li>
+<li>(Fonction) : note moyenne du sport</li>
+<li>Adapter : NOM (du climat)</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>CentrePratique</td>
+ <td>
+Obtention d’une collection
+<ul>
+<li>CentrePratique : id, NOM, EMAIL, SITEWEB, NOTELEPHONE</li>
+<li>(Fonction) : note moyenne du centre de pratique</li>
+<li>Adapter : NOM (du climat)</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>Magasin</td>
+ <td>
+Obtention d’une collection
+<ul>
+<li>Magasin : id, NOM, EMAIL, SITEWEB, NOTELEPHONE</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>Équipement</td>
+ <td>
+Obtention d’une collection
+<ul>
+<li>Équipement : id, NOM, DESCRIPTION</li>
+<li>FairePartie : id (du type d’équipement)</li>
+<li>TypeÉquipement : NOM</li>
+<li>Fabriquer : id (du fabricant)</li>
+<li>Fabricant : NOM</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>Utilisateur</td>
+ <td>
+Obtention d’une collection
+<ul>
+<li>Utilisateur : NOMUTILISATEUR, EMAIL, PRENOM, NOM, NOTELEPHONE</li>
+</ul>
+ </td>
 </tr>
 </table>
