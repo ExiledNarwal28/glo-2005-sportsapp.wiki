@@ -15,3 +15,7 @@
 [Modèle entité-relation](Modèle-entité-relation)
 
 [Schéma relationnel](Schéma-relationnel)
+
+[Fonctionnalités du niveau serveur de BD](Fonctionnalités-du-niveau-serveur-de-BD)
+* [Création de relations](Fonctionnalités-du-niveau-serveur-de-BD#création-de-relations)
+* [Requêtes et routines](Fonctionnalités-du-niveau-serveur-de-BD#requêtes-et-routines)
