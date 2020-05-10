@@ -13,3 +13,5 @@
 * [Gestion de données (BD)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#gestion-de-données-bd)
 
 [Modèle entité-relation](Modèle-entité-relation)
+
+[Schéma relationnel](Schéma-relationnel)
