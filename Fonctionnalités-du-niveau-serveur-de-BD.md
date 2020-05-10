@@ -12,4 +12,89 @@ La population des données d’exemple ne sont pas répertoriées dans les liste
 
 Voici les requêtes sur les pages de détails : 
 
-TODO
+<table>
+
+<tr>
+ <th scope="col">Relation</th>
+ <th scope="col">Requêtes</th>
+</tr>
+<tr>
+ <td>Sport</td>
+ <td>
+Obtention des détails
+<ul>
+<li>Sport : id, nom</li>
+<li>(Fonction) : note moyenne du sport</li>
+<li>Adapter : nom(du climat)</li>
+<li>Climat : nom</li>
+<li>TypeÉquipement : nom</li>
+<li>RecommanderSport : id (de la recommendation)</li>
+<li>Recommendation : nomUtilisateur, commentaire, note, date</li>
+</ul>
+Ajout d’une recommandation
+<ul>
+<li>Recommandation : Insertion</li>
+<li>RecommanderSport : Insertion</li>
+</ul>
+ </td>
+</tr>
+<tr>
+  <td>CentrePratique</td>
+  <td>
+Obtention des détails
+<ul>
+<li>CentrePratique : id, nom, email, siteWeb, noTelephone</li>
+<li>(Fonction) : note moyenne du centre de pratique</li>
+<li>Faire: nom(du climat)</li>
+<li>Climat : nom</li>
+<li>RecommanderCentrePratique : id (de la recommendation)</li>
+<li>Recommendation : nomUtilisateur, commentaire, note, date</li>
+</ul>
+Ajout d’une recommandation
+<ul>
+<li>Recommandation : Insertion</li>
+<li>RecommanderCentrePratique : Insertion</li>
+</ul>
+  </td>
+</tr>
+<tr>
+  <td>Magasin</td>
+  <td>
+Obtention des détails
+<ul>
+<li>Magasin : id, nom, email, siteWeb, noTelephone</li>
+<li>Équipement : id, nom</li>
+<li>Annoncer: id, état, prix, date</li>
+</ul>
+  </td>
+</tr>
+<tr>
+  <td>Équipement</td>
+  <td>
+Obtention des détails
+<ul>
+<li>Équipement : id, nom</li>
+<li>FairePartie : id (du type d’équipement)</li>
+<li>Demander: id (du sport)</li>
+<li>Sport : id, nom</li>
+<li>Magasin : id, nom</li>
+<li>Annoncer: id, état, prix, date</li>
+</ul>
+  </td>
+</tr>
+<tr>
+  <td>Utilisateur</td>
+  <td>
+Obtention des détails
+<ul>
+<li>Utilisateur : nomUtilisateur, email, prénom, nom, noTelephone, dateCréation, dateDernièreConnexion</li>
+<li>Recommendation : nomUtilisateur, commentaire, note, date</li>
+<li>RecommanderSport : id (du sport)</li>
+<li>Sport : nom</li>
+<li>Recommendation : nomUtilisateur, commentaire, note, date</li>
+<li>RecommanderCentrePratique : id (du centre de pratique)</li>
+<li>CentrePratique : nom</li>
+</ul>
+  </td>
+</tr>
+</table>
