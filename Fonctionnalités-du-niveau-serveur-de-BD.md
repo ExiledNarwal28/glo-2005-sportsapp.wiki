@@ -159,3 +159,91 @@ Obtention d’une collection
  </td>
 </tr>
 </table>
+
+Voici les requêtes sur les pages d’authentification : 
+
+<table>
+<tr>
+ <th scope="col">Relation</th>
+ <th scope="col">Requêtes</th>
+</tr>
+<tr>
+ <td>Utilisateur</td>
+ <td>
+Enregistrement d’un utilisateur
+<ul>
+<li>Utilisateur : Insertion</li>
+</ul>
+Connexion d’un utilisateur
+<ul>
+<li>MotDePasse : motDePasse</li>
+<li>Utilisateur : nomUtilisateur, email, prénom, nom, noTelephone, dateCréation, dateDernièreConnexion</li>
+<li>Utilisateur : Mise à jour (dateDernièreConnexion)</li>
+</ul>
+ </td>
+</tr>
+</table>
+
+Voici les requêtes sur les pages de statistiques : 
+
+<table>
+<tr>
+ <th scope="col">Relation</th>
+ <th scope="col">Requêtes</th>
+</tr>
+<tr>
+ <td>Événement</td>
+ <td>
+Obtention d’un collection
+<ul>
+<li>Événements : date</li>
+<li>PossèderUn : nom (du type d’événement)</li>
+</ul>
+ </td>
+</tr>
+</table>
+
+Voici les routines de la base de données : 
+
+<table>
+<tr>
+ <th scope="col">Routine</th>
+ <th scope="col">Requêtes</th>
+</tr>
+<tr>
+ <td>Validation d’une note de recommandation</td>
+ <td>
+(Gâchette sur la relation des recommandations)
+<ul>
+<li>Validation que la nouvelle note est entre 0 et 5</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>Rapport d’une connexion d’utilisateur</td>
+ <td>
+(lors de la connexion d’un utilisateur dans l’application)
+<ul>
+<li>Événement : Insertion</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>Rapport d’un enregistrement d’utilisateur</td>
+ <td>
+(Gâchette sur la relation des utilisateurs)
+<ul>
+<li>Événement : Insertion</li>
+</ul>
+ </td>
+</tr>
+<tr>
+ <td>Rapport d’un ajout de recommandation</td>
+ <td>
+(Gâchette sur la relation des recommandations)
+<ul>
+<li>Événement : Insertion</li>
+</ul>
+ </td>
+</tr>
+</table>
