@@ -1,3 +1,4 @@
 # Contents
-### [Énonciation du problème](Énonciation-du-problème)	 
-### [Exigences](Exigences)
+[Énonciation du problème](Énonciation-du-problème)	 
+
+[Exigences](Exigences)
