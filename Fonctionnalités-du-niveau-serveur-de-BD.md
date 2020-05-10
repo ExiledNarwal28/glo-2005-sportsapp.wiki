@@ -273,4 +273,4 @@ Pour les relations qui ne possèdent pas d’index, nous avons estimé que l’a
 
 # Normalisation des relations
 
-Comme les relations ont été formulées de façon à inclure le moins de dépendances fonctionnelles possibles au sein de chacune d’entre elles, toutes nos relations répondent aux contraintes de la cinquième forme normale. Une analyse des dépendances fonctionnelles de chacune des relations peut être trouvée en [annexe](TODO). Ce haut niveau de normalisation nous a permis de diminuer la redondance, ainsi que de réduire les anomalies de mise à jour, d’insertions et de suppressions.
+Comme les relations ont été formulées de façon à inclure le moins de dépendances fonctionnelles possibles au sein de chacune d’entre elles, toutes nos relations répondent aux contraintes de la cinquième forme normale. Une analyse des dépendances fonctionnelles de chacune des relations peut être trouvée en [annexe](Annexe#normalisation-des-relations). Ce haut niveau de normalisation nous a permis de diminuer la redondance, ainsi que de réduire les anomalies de mise à jour, d’insertions et de suppressions.
