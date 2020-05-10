@@ -247,3 +247,15 @@ Voici les routines de la base de données :
  </td>
 </tr>
 </table>
+
+# Indexation et optimisation
+
+Pour ce qui est de l’indexation des relations de la base de données, nous avons déterminé qu’il est avantageux d’optimiser les requêtes conditionnelles aux différents attributs name de nos relations. L’idée d’ajouter des indexs sur les attributs de nom des relations est tout à fait logique puisque nous estimons qu’un utilisateur moyen produira, la majorité du temps, des requêtes qui trieront les tuples d’une relation en fonction de leur nom. En suivant ce raisonnement, il est beaucoup plus probable qu’un utilisateur fasse la recherche d’un centre de pratique en se servant du nom de celui-ci, plutôt que de son numéro de téléphone ou son adresse courriel. Nous estimons ainsi que le nombre de requêtes conditionnelles au nom d’une entitée sera beaucoup plus grand que le nombre de requêtes faites sur chacun des autres attributs de cette entitée.
+
+Nous avons choisi d’implémenter des index en arbre binaire sur les champs name concernés. Cela est logique, puisqu’un arbre binaire permettra une recherche rapide en ordonnant les chaînes de caractères.
+
+Concernant l’obtention de la note moyenne d’un sport ou d’un centre de pratique, il s’agit en fait du résultat d’une fonction de la base de données.
+
+Par rapport aux climats, la table a name comme clé primaire. Il est donc inutile d’y implémenter un index en arbre binaire.
+
+Voici donc les index en arbre binaire implémentés dans la base de données : 
