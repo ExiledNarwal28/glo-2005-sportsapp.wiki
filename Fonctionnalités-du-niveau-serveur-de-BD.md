@@ -259,3 +259,18 @@ Concernant l’obtention de la note moyenne d’un sport ou d’un centre de pra
 Par rapport aux climats, la table a name comme clé primaire. Il est donc inutile d’y implémenter un index en arbre binaire.
 
 Voici donc les index en arbre binaire implémentés dans la base de données : 
+
+| Relation                          | Attribut indexé | Explication supplémentaire               |
+| --------------------------------- | --------------- | ---------------------------------------- |
+| Sports / sports                   | `name`          |                                          |
+| CentrePratique / practice_centers | `name`          |                                          |
+| Magasin / shops                   | `name`          |                                          |
+| TypeÉquipement / equipment_types  | `name`          | Utilisé comme filtre sur les équipements |
+| Fabricant / manufacturers         | `name`          | Utilisé comme filtre sur les équipements |
+| Équipement / equipments           | `name`          | `description` est trop grand pour être utilisé comme index |
+
+Pour les relations qui ne possèdent pas d’index, nous avons estimé que l’attribut à partir duquel les contraintes sont le plus souvent formulées est la clé primaire de la relation. Il n’est donc pas nécessaire d’y ajouter d’index.
+
+# Normalisation des relations
+
+Comme les relations ont été formulées de façon à inclure le moins de dépendances fonctionnelles possibles au sein de chacune d’entre elles, toutes nos relations répondent aux contraintes de la cinquième forme normale. Une analyse des dépendances fonctionnelles de chacune des relations peut être trouvée en [annexe](TODO). Ce haut niveau de normalisation nous a permis de diminuer la redondance, ainsi que de réduire les anomalies de mise à jour, d’insertions et de suppressions.
