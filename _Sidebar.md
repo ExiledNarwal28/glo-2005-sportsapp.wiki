@@ -20,3 +20,4 @@
 * [Création de relations](Fonctionnalités-du-niveau-serveur-de-BD#création-de-relations)
 * [Requêtes et routines](Fonctionnalités-du-niveau-serveur-de-BD#requêtes-et-routines)
 * [Indexation et optimisation](Fonctionnalités-du-niveau-serveur-de-BD/#indexation-et-optimisation)
+* [Normalisation des relations](Fonctionnalités-du-niveau-serveur-de-BD#normalisation-des-relations)
