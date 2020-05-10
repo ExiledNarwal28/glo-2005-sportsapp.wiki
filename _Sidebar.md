@@ -11,3 +11,5 @@
 * [Interface utilisateur (UI/FrontEnd)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#interface-utilisateur-uifrontend)
 * [Logique de l’application (API/BackEnd)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#logique-de-lapplication-apibackend)
 * [Gestion de données (BD)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#gestion-de-données-bd)
+
+[Modèle entité-relation](Modèle-entité-relation)
