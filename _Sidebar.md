@@ -6,3 +6,8 @@
 [Exigences](Exigences)
 
 [Vidéos de démonstration](Vidéos-de-démonstration)
+
+[Spécifications du système et des responsabilités des trois niveaux](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux)
+* [Interface utilisateur (UI/FrontEnd)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#interface-utilisateur-uifrontend)
+* [Logique de l’application (API/BackEnd)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#logique-de-lapplication-apibackend)
+* [Gestion de données (BD)](Spécifications-du-système-et-des-responsabilités-des-trois-niveaux#gestion-de-données-bd)
