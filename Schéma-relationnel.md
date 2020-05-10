@@ -1,4 +1,4 @@
-Afin de rester uniforme, l’entièreté de l’application développée est en anglais. Ceci inclut également les relations, attributs et tout autre élément de la base de données. Le [tableau des traductions des termes utilisés](TODO) permet de faire le pont entre la théorie et l’implémentation réelle.
+Afin de rester uniforme, l’entièreté de l’application développée est en anglais. Ceci inclut également les relations, attributs et tout autre élément de la base de données. Le [tableau des traductions des termes utilisés](Annexe#traduction-des-termes-utilisés) permet de faire le pont entre la théorie et l’implémentation réelle.
 
 **Post-release note : primary keys are supposed to be underlined, but markdown is markdown. I think it's pretty clear which key is primary and which is foreign, but feel free to ask for help!**
 
