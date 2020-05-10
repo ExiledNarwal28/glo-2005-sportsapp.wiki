@@ -33,6 +33,7 @@ Ceci ne liste que les noms des relations implémentées. Les attributs et autres
 Les dépendances fonctionnelles ainsi que la forme normale de chacune de nos relations seront formulées ci-dessous.
 
 **Utilisateur / users**
+
 Cette relation possède les dépendances fonctionnelles suivantes:
 ```
 {username} → {email, creation_date, last_login_date, first_name, last_name,  phone_number}
@@ -41,6 +42,7 @@ Cette relation possède les dépendances fonctionnelles suivantes:
 Les attributs username et email sont respectivement la clé primaire et une clé candidate de la relation. Comme la relation répond aux contraintes de la troisième forme normale et que toutes ses clés candidates sont formées d’un seul attribut, cette relation est donc de cinquième forme normale.
 
 **MotDePasse / passwords**
+
 Cette relation possède la dépendance fonctionnelle suivante:
 ```
 {username} → {password}
@@ -48,6 +50,7 @@ Cette relation possède la dépendance fonctionnelle suivante:
 L’attribut username est la clé primaire de la relation. Cette relation répond donc aux contraintes de la cinquième forme normale.
 
 **Sport / sports**
+
 Cette relation possède la dépendance fonctionnelle suivante:
 ```
 {id} → {name}
@@ -55,6 +58,7 @@ Cette relation possède la dépendance fonctionnelle suivante:
 L’attribut id est la clé primaire de la relation. Cette relation répond donc aux contraintes de la cinquième forme normale.
 
 **CentrePratique / practice_centers**
+
 Cette relation possède les dépendances fonctionnelles suivantes:
 ```
 {id} → {name, email, web_site, phone_number}
@@ -64,6 +68,7 @@ Cette relation possède les dépendances fonctionnelles suivantes:
 Après avoir étudié les différents profils de centre sportifs en ligne, nous avons remarqué la présence des dépendances fonctionnelles 2 et 3 mentionnées ci-haut. L’attribut id est la clé primaire de la relation, `{name, web_site, phone_number}` et `{name, email, phone_number}` sont des superclés de la relation. Comme la relation répond aux contraintes de la troisième forme normale et que toutes ses clés candidates sont formées d’un seul attribut, cette relation est donc de la cinquième forme normale.
 
 **Recommendation / recommendations**
+
 Cette relation possède les dépendances fonctionnelles suivantes:
 ```
 {id} → {username, comment, note, date}
@@ -72,6 +77,7 @@ Cette relation possède les dépendances fonctionnelles suivantes:
 L’attribut id est la clé primaire de la relation et `{username, date}` est une superclé de la relation. Comme la relation répond aux contraintes de la troisième forme normale et que toutes ses clés candidates sont formées d’un seul attribut, cette relation est donc de cinquième forme normale.
 
 **RecommanderSport / sport_recommendations**
+
 Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 ```
 {sport_id, recommendation_id} → {sport_id, recommendation_id}
@@ -79,6 +85,7 @@ Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 Elle est donc de la cinquième forme normale.
 
 **RecommanderCentrePratique / practice_center_recommendations**
+
 Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 ```
 {practice_center_id, recommendation_id} → {practice_center_id, recommendation_id}
@@ -86,6 +93,7 @@ Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 Elle est donc de la cinquième forme normale.
 
 **Climate / climates**
+
 Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 ```
 {name} → {name}
@@ -93,6 +101,7 @@ Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 Elle est donc de la cinquième forme normale.
 
 **Adapter / sport_climates**
+
 Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 ```
 {sport_id, climate_name} → {sport_id, climate_name}
@@ -100,6 +109,7 @@ Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 Elle est donc de la cinquième forme normale.
 
 **Faire / practice_center_climates**
+
 Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 ```
 {practice_center_id, climate_name} → {practice_center_id, climate_name}
@@ -107,6 +117,7 @@ Cette relation possède l’unique dépendance fonctionnelle triviale suivante:
 Elle est donc de la cinquième forme normale.
 
 **Fabricant / manufacturers**
+
 Cette relation possède la dépendance fonctionnelle suivante:
 ```
 {id} → {name}
@@ -114,6 +125,7 @@ Cette relation possède la dépendance fonctionnelle suivante:
 L’attribut id est la clé primaire de la relation. Cette relation répond donc aux contraintes de la cinquième forme normale.
 
 **TypeÉquipement / equipment_types**
+
 Cette relation possède la dépendance fonctionnelle suivante:
 ```
 {id} → {name}
@@ -121,6 +133,7 @@ Cette relation possède la dépendance fonctionnelle suivante:
 L’attribut id est la clé primaire de la relation. Cette relation répond donc aux contraintes de la cinquième forme normale.
 
 **Équipement / equipments**
+
 Cette relation possède les dépendances fonctionnelles suivantes:
 ```
 {id} → {manufacturer, type_id, name, description}
