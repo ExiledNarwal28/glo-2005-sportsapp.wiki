@@ -1,5 +1,5 @@
 # SportsApp
-## Application de consultation de lieux et de sports
+## Application to discover locations and sports
 
 This report is almost entirely written in French, since this project is part of course GLO-2005 at Laval University (Quebec City, Quebec, Canada). Feel free to ask the maintainers for any explanation.
 
