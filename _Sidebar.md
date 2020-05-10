@@ -23,3 +23,5 @@
 * [Normalisation des relations](Fonctionnalités-du-niveau-serveur-de-BD#normalisation-des-relations)
 
 [Fonctionnalités de la logique d’affaire](Fonctionnalités-de-la-logique-d’affaire)
+
+[Fonctionnalités de l’interface utilisateur](Fonctionnalités-de-l’interface-utilisateur)
