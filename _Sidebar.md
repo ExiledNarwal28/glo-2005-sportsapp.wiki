@@ -25,3 +25,9 @@
 [Fonctionnalités de la logique d’affaire](Fonctionnalités-de-la-logique-d’affaire)
 
 [Fonctionnalités de l’interface utilisateur](Fonctionnalités-de-l’interface-utilisateur)
+
+[Annexe](Annexe)
+* [Visualisation de la base de données](Annexe#visualisation-de-la-base-de-données)
+* [Traduction des termes utilisés](Annexe#traduction-des-termes-utilisés)
+* [Normalisation des relations](Annexe#normalisation-des-relations)
+* [Interactions entre les couches](Annexe#interactions-entre-les-couches)
